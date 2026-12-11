@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-235218-3695-NarayanLowCatenaryDegreeSpectrum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each choice of parameters satisfying the assumptions below, let $g_0=a$ and $g_i=ah+id$ for $1\\le i\\le k$, and write $S=\\langle g_0,g_1,\\ldots,g_k\\rangle$ for the additive monoid they generate.\n\nFor $n\\in S$, use the full set of factorizations on these generators,\n$$Z(n)=\\left\\{(z_0,\\ldots,z_k)\\in\\mathbb{N}_0^{k+1}\\ \\middle|\\ \\sum_{i=0}^k z_i g_i=n\\right\\}.$$\nFor $z,w\\in Z(n)$, put $m_i=\\min(z_i,w_i)$ and define their distance by\n$$\\operatorname{dist}(z,w)=\\max\\left\\{\\sum_{i=0}^k(z_i-m_i),\\ \\sum_{i=0}^k(w_i-m_i)\\right\\}.$$\nThe catenary degree $c(n)$ is the least $B\\in\\mathbb{N}_0$ for which every pair in $Z(n)$ can be joined by a finite chain in $Z(n)$ with every successive distance at most $B$. The catenary degree spectrum is $C(S)=\\{c(n)\\mid n\\in S\\}$.\n\nProve or disprove that the containment in the second assertion of Narayan’s Conjecture 18.1 holds for every allowed choice of parameters.\n$$C(S)\\cap[0,h+1]\\subseteq\\{0,2,h+1\\}.$$",
+          "title": "Narayan’s Conjecture on the Low Catenary Degree Spectrum",
+          "value": "Asks whether an element can have a catenary degree in the stated closed interval outside the three listed values."
+        },
+        "zh": {
+          "statement": "对满足下列假设的任意一组参数，令 $g_0=a$，且对 $1\\le i\\le k$ 令 $g_i=ah+id$。记这些生成元生成的加法幺半群为 $S=\\langle g_0,g_1,\\ldots,g_k\\rangle$。\n\n对 $n\\in S$，取它在这些生成元上的全分解集\n$$Z(n)=\\left\\{(z_0,\\ldots,z_k)\\in\\mathbb{N}_0^{k+1}\\ \\middle|\\ \\sum_{i=0}^k z_i g_i=n\\right\\}.$$\n对 $z,w\\in Z(n)$，令 $m_i=\\min(z_i,w_i)$，定义两分解的距离为\n$$\\operatorname{dist}(z,w)=\\max\\left\\{\\sum_{i=0}^k(z_i-m_i),\\ \\sum_{i=0}^k(w_i-m_i)\\right\\}.$$\n元素 $n$ 的链度 $c(n)$ 是使下列性质成立的最小非负整数 $B$。任取 $Z(n)$ 中两个分解，都能用一条完全位于 $Z(n)$ 内的有限链连接，且每对相邻分解的距离至多为 $B$。记链度谱为 $C(S)=\\{c(n)\\mid n\\in S\\}$。\n\n证明或否证 Narayan 猜想 18.1 第二句的断言，即下列包含关系对每一组允许的参数都成立。\n$$C(S)\\cap[0,h+1]\\subseteq\\{0,2,h+1\\}.$$",
+          "title": "Narayan 的低链度谱猜想",
+          "value": "询问指定闭区间内能否出现所列三个值以外的元素链度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ashwin Narayan"
+        ],
+        "locator": "Section Eighteen, Conjecture Eighteen dot One, second assertion on page twenty-two.",
+        "path": "README.md",
+        "prior_credit": "Ashwin Narayan posed the low-spectrum exclusion in Conjecture Eighteen dot One and stated membership of the upper endpoint in Theorem Seventeen dot One.",
+        "revision": "20f26ce90ffa9e5a7e9d3dbf934b1300595289d4",
+        "sha256": "3ffdb9abcfc83213b4f7ce02eb95ed3f04b113fb9ed162a51ec542d2d536ec07"
+      },
+      "state": "preparing",
+      "target_digest": "4c708620f021d18d12406de2afeda68a953122d6a14cfc379677f7c6bcea4d4e"
+    }
+  }
 }
