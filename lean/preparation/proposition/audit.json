@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The domain includes k equal to three and k equal to a minus two, as well as h equal to two. At a equal to five the k endpoints coincide.",
+      "clause": "parameters",
+      "conclusion": "The inequality that k plus two is at most a expresses the manuscript upper bound and implies the paper’s standing strict upper bound.",
+      "definitions": "Natural numbers in Lean include zero. The inequalities and coprimality encode the positive integer domain in the manuscript.",
+      "dependencies": "The comparisons use natural number order and addition, and the greatest common divisor condition uses Mathlib coprimality.",
+      "hypotheses": "Positivity of d is explicit. The bounds on h and k and the upper bound on k force positivity of a, h and k.",
+      "nonvacuity": "The values a equal to five, h equal to two, d equal to one and k equal to three satisfy every hypothesis.",
+      "quantifiers": "The four natural number parameters are universally quantified and the conclusion applies whenever every listed hypothesis holds.",
+      "scope_and_credit": "Section Three supplies the standing conditions and the first sentence of Conjecture Eighteen dot One supplies the narrower range shared by both assertions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The indices zero and k are included. Index zero contributes a, with the next coordinate reserved for a times h plus d.",
+      "clause": "generators",
+      "conclusion": "The two branches recover the original generalized arithmetic tuple in Section Three and retain its order.",
+      "definitions": "The generator at index zero is a. Each positive index gives a times h plus that index times d.",
+      "dependencies": "Finite index functions, equality with index zero and natural number arithmetic implement the generator tuple.",
+      "hypotheses": "Positivity makes the generators strictly increasing and the index bounds put every positive index strictly below a.",
+      "nonvacuity": "The tuple has at least four entries. Its first two entries are coprime by the hypothesis on a and d.",
+      "quantifiers": "For each admissible parameter tuple the definition assigns a generator to each index from zero through k.",
+      "scope_and_credit": "Narayan’s Section Three uses this tuple. The expanded tuple with an extra coordinate has its own statement in Conjecture Eighteen dot Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero has only the all-zero vector because each generator is positive. Unrepresented natural numbers have empty fibers.",
+      "clause": "factorizations",
+      "conclusion": "Every vector satisfying the weight equation belongs to the fiber, including distinct vectors that have the same length.",
+      "definitions": "A function on the index type represents a vector of length k plus one. The subtype equality imposes the manuscript’s weight equation.",
+      "dependencies": "The finite universal sum uses each index once and the subtype retains the complete coordinate vector.",
+      "hypotheses": "The generators are the original tuple for the current parameters. Spectrum membership requires a represented element through an inhabited fiber.",
+      "nonvacuity": "The zero vector witnesses representation of zero. A unit vector at index zero witnesses representation of a.",
+      "quantifiers": "For each natural number n, the subtype ranges over every nonnegative coordinate vector whose weighted sum is n.",
+      "scope_and_credit": "Section Three gives the complete factorization set. Its one-based general indexing becomes zero-based with the same generator coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal vectors have zero distance. Disjoint support gives common part zero and distance equal to the larger original length.",
+      "clause": "distance",
+      "conclusion": "The two sums retain multiplicity on all coordinates and their maximum gives the symmetric distance between the factorizations.",
+      "definitions": "The common part has the smaller multiplicity at each index. Distance is the larger length after removing the common part from both vectors.",
+      "dependencies": "The formula uses pointwise minimum, natural subtraction, finite sums and maximum on the two coordinate functions.",
+      "hypotheses": "The two vectors use the same generator index set. The common part is at most both coordinates, so natural subtraction gives the residual.",
+      "nonvacuity": "Every pair of factorizations has a finite natural distance, including the coincident pair in the zero fiber.",
+      "quantifiers": "For two coordinate vectors in a single fiber, each minimum and each residual is computed coordinate by coordinate.",
+      "scope_and_credit": "The dossier cross-references Omidali for this standard definition. Narayan uses the factorization lengths and common part in Section Seventeen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Reflexivity permits chains with zero steps. The distance on each nontrivial step may equal the bound.",
+      "clause": "least-chain-bound",
+      "conclusion": "A degree is the least bound precisely when it connects all pairs and is at most every other bound that connects all pairs.",
+      "definitions": "Reflexive transitive closure gives finite chains inside the fiber. Each edge obeys the inclusive distance bound and the degree is the least universal threshold.",
+      "dependencies": "The chain uses Mathlib reflexive transitive closure on the subtype and the minimum uses IsLeast on the ordered natural numbers.",
+      "hypotheses": "The spectrum requires a represented element. The endpoints and all intermediate vertices belong to the factorization subtype for that same element.",
+      "nonvacuity": "The positive generators bound each coordinate by the represented value, making every fiber finite. A common bound for all pairwise distances therefore exists.",
+      "quantifiers": "For a fixed element and candidate natural bound, the connectivity condition quantifies over every pair of factorizations in its complete fiber.",
+      "scope_and_credit": "Narayan’s Section Seventeen uses the elementwise catenary degree. The dossier cross-references Omidali for its standard definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The singleton fiber of zero connects at bound zero. An empty fiber contributes no value to the spectrum.",
+      "clause": "spectrum",
+      "conclusion": "The set contains the degrees of all represented elements, with multiple witnesses permitted for each value.",
+      "definitions": "The set of natural number degrees is specified by an inhabited factorization subtype and a least-bound predicate on that same fiber.",
+      "dependencies": "The set builder uses the same complete fibers and bounded chains as the preceding definitions.",
+      "hypotheses": "Requiring an inhabited fiber restricts the set to values achieved on elements of the generated monoid.",
+      "nonvacuity": "The zero element and its unique factorization provide a witness for the spectrum value zero.",
+      "quantifiers": "Membership requires a represented natural number whose degree is the given value.",
+      "scope_and_credit": "The target models the spectrum denoted C of S in the manuscript and used in Sections Seventeen and Eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The interval includes both endpoints. All three allowed values are distinct because the height is at least two.",
+      "clause": "low-degree-exclusion",
+      "conclusion": "Every attained degree in the interval must equal zero, two or one more than the height parameter.",
+      "definitions": "The intersection restricts attained degrees to the closed interval and the right side specifies the three allowed values.",
+      "dependencies": "The conclusion uses set intersection, a closed interval and subset over the natural numbers. The endpoint theorem and the companion conjecture supply context.",
+      "hypotheses": "The target uses the shared standing and narrowed parameter conditions and the original generator tuple.",
+      "nonvacuity": "The parameter domain is inhabited and degree zero supplies a left side member. An attained degree inside the interval outside the listed set would refute the target.",
+      "quantifiers": "For each admissible parameter tuple the subset proposition ranges over every degree in the spectrum and the closed interval.",
+      "scope_and_credit": "Ashwin Narayan posed this exclusion in the second sentence. His first sentence asks for occurrence of degree two. Theorem Seventeen dot One states occurrence of the upper endpoint.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9a8dadb41183342e6e5893949e24ad1696eb0744d3de764c8f0a3c993dba08fd",
+  "repository": "lean4human/L4H-20261211-235218-3695-NarayanLowCatenaryDegreeSpectrum",
+  "reviewer_operation": "site-review-02WFHq_AXuLRnSmtgkwDMjZ25EK16SH7aw72rRYzpfE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second sentence of Conjecture Eighteen dot One follows the explicit membership assertion for degree two and shares its parameter range. In the catenary spectrum context the closed interval contains only the listed attained values. The frozen manuscript and target express that exclusion using the original tuple and complete fibers. The clauses account for the parameter domain, generators, factorizations, distance, least connecting bound, spectrum and closed-interval subset. The first sentence independently asks for the occurrence of degree two. Theorem Seventeen dot One concerns occurrence of the upper endpoint.",
+  "source_digest": "3ffdb9abcfc83213b4f7ce02eb95ed3f04b113fb9ed162a51ec542d2d536ec07",
+  "target_id": "proposition"
+}
