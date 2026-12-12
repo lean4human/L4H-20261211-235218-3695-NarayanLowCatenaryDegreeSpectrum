@@ -24,6 +24,30 @@
           "value": "询问指定闭区间内能否出现所列三个值以外的元素链度。"
         }
       },
+      "review": {
+        "boundary_cases": "The narrowed bounds on k and the interval endpoints are inclusive. A singleton fiber admits the reflexive chain at threshold zero.",
+        "correspondence": {
+          "conclusion": "Every attained degree in the closed interval from zero through one more than the height parameter belongs to the listed set.",
+          "correspondence": "Lean uses the original generator coordinates, enforces the weighted sum, takes the least connecting bound, and checks subset in the stated direction.",
+          "definitions": "Section Three gives the original generator tuple and complete factorization fiber. Residual length distance and bounded chains define the elementwise degree used in Section Seventeen.",
+          "hypotheses": "The positive integer and coprimality conditions hold together with the lower bound on height. The narrower inclusive bounds on k imply the standing bounds.",
+          "reviewer": "site-review-02WFHq_AXuLRnSmtgkwDMjZ25EK16SH7aw72rRYzpfE",
+          "scope": "The frozen proposition covers the second-sentence exclusion. The first sentence separately asks for the occurrence of degree two.",
+          "source_statement": "The second sentence of Narayan’s Conjecture Eighteen dot One on page twenty-two says that the indicated interval contains only the three listed catenary degrees."
+        },
+        "dependencies": "The target uses Mathlib for natural number coprimality, finite sums, reflexive transitive closure, least elements and sets. The source uses the standard factorization definitions.",
+        "domains": "The parameters are positive integers in the stated ranges. Factorization coordinates, represented values, edge bounds and degrees are nonnegative integers.",
+        "evidence": {
+          "audit_sha256": "448e863264bf10f47c12f233cb6b3d187c86fe5eccf6bdd34a435f7d93844b3c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9a8dadb41183342e6e5893949e24ad1696eb0744d3de764c8f0a3c993dba08fd"
+        },
+        "nonvacuity": "The tuple with first parameter five, height two, step one and last index three is admissible. Every admissible monoid contains zero, of degree zero.",
+        "preparer": "site-publication-20f26ce90ffa9e5a7e9d3dbf934b1300595289d4",
+        "reviewer": "site-review-02WFHq_AXuLRnSmtgkwDMjZ25EK16SH7aw72rRYzpfE",
+        "source_sha256": "3ffdb9abcfc83213b4f7ce02eb95ed3f04b113fb9ed162a51ec542d2d536ec07",
+        "target_digest": "4c708620f021d18d12406de2afeda68a953122d6a14cfc379677f7c6bcea4d4e"
+      },
       "source": {
         "authors": [
           "Ashwin Narayan"
@@ -34,7 +58,7 @@
         "revision": "20f26ce90ffa9e5a7e9d3dbf934b1300595289d4",
         "sha256": "3ffdb9abcfc83213b4f7ce02eb95ed3f04b113fb9ed162a51ec542d2d536ec07"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "4c708620f021d18d12406de2afeda68a953122d6a14cfc379677f7c6bcea4d4e"
     }
   }
